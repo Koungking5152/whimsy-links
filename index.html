@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whimsy Craft | Connections</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#F8F5F0',
+                        warmGold: '#C8A96A',
+                        softBrown: '#8C7A6B',
+                        darkBeige: '#E6DFD3'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-neutral-800 font-sans min-h-screen flex flex-col items-center justify-between p-6 relative overflow-hidden">
+
+    <!-- พื้นหลังลวดลายธรรมชาติจางๆ -->
+    <div class="absolute inset-0 z-0 opacity-40 pointer-events-none">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=80" alt="background" class="w-full h-full object-cover filter blur-md transform scale-110">
+        <div class="absolute inset-0 bg-cream/90"></div>
+    </div>
+
+    <!-- ส่วนเนื้อหาหลัก -->
+    <main class="w-full max-w-md mx-auto z-10 flex flex-col items-center text-center mt-12">
+        
+        <!-- โลโก้ / รูปโปรไฟล์ร้าน -->
+        <div class="w-24 h-24 rounded-full bg-white border border-darkBeige flex items-center justify-center shadow-sm mb-6 overflow-hidden">
+            <!-- สัญลักษณ์แทนผลึกหิน/คริสตัล -->
+            <span class="text-3xl text-warmGold">✦</span>
+        </div>
+
+        <!-- Whimsy Craft manifests tools-->
+        <h1 class="font-serif text-3xl tracking-widest text-neutral-950 font-semibold mb-2">WHIMSY CRAFT</h1>
+        <p class="text-xs tracking-wider text-softBrown uppercase font-medium mb-8">Premium Handmade Crystal Jewelry</p>
+
+        <!-- กลุ่มปุ่มกด (Linktree Buttons) -->
+        <div class="w-full space-y-4">
+
+            <!-- 📸 Instagram -->
+            <a href="https://www.instagram.com/whimsycraft.jewels?igsh=MW42YjM4bW43YW1hZA%3D%3D&utm_source=qr" 
+               target="_blank" rel="noopener noreferrer" 
+               class="block w-full py-4 px-6 bg-white/80 backdrop-blur-sm border border-darkBeige/70 hover:border-warmGold hover:bg-white text-neutral-800 font-medium tracking-wide text-sm rounded-none shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
+                📸 Instagram (@whimsycraft.jewels)
+            </a>
+
+            <!-- 🎵 TikTok -->
+            <a href="https://www.tiktok.com/@whimsycraft.jewels?_r=1&_t=ZS-97uYjyFsoU9" 
+               target="_blank" rel="noopener noreferrer" 
+               class="block w-full py-4 px-6 bg-white/80 backdrop-blur-sm border border-darkBeige/70 hover:border-warmGold hover:bg-white text-neutral-800 font-medium tracking-wide text-sm rounded-none shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
+                🎵 TikTok (@whimsycraft.jewels)
+            </a>
+
+            <!-- 📘 Facebook -->
+            <a href="https://www.facebook.com/share/1ZoKbE2w7C/?mibextid=wwXIfr" 
+               target="_blank" rel="noopener noreferrer" 
+               class="block w-full py-4 px-6 bg-white/80 backdrop-blur-sm border border-darkBeige/70 hover:border-warmGold hover:bg-white text-neutral-800 font-medium tracking-wide text-sm rounded-none shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
+                📘 Facebook Page
+            </a>
+
+            <!-- 💬 WhatsApp (ลิงก์เปล่า รอใส่เบอร์โทร) -->
+            <a href="#" 
+               class="block w-full py-4 px-6 bg-white/80 backdrop-blur-sm border border-darkBeige/70 hover:border-warmGold hover:bg-white text-neutral-800 font-medium tracking-wide text-sm rounded-none shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
+                💬 Chat on WhatsApp
+            </a>
+
+            <!-- ✉️ Email -->
+            <a href="mailto:wandandwhimsie@gmail.com" 
+               class="block w-full py-4 px-6 bg-white/80 backdrop-blur-sm border border-darkBeige/70 hover:border-warmGold hover:bg-white text-neutral-800 font-medium tracking-wide text-sm rounded-none shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
+                ✉️ Email: wandandwhimsie@gmail.com
+            </a>
+
+        </div>
+    </main>
+
+    <!-- เครดิตท้ายแถว -->
+    <footer class="z-10 text-[10px] uppercase tracking-widest text-neutral-400 mt-16 mb-4">
+        &copy; 2026 Whimsy Craft. All rights reserved.
+    </footer>
+
+</body>
+</html>
